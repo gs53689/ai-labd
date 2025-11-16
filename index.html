@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Pogoda - Placeholder</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+        }
+        #currentWeather, #forecast {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        #forecast p {
+            padding: 6px 0;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Sprawdź pogodę</h2>
+
+    <input type="text" id="city" placeholder="Podaj nazwę miasta" />
+    <button id="btn">Pogoda</button>
+
+    <div id="currentWeather">
+        <h3>Aktualna pogoda</h3>
+        <p>Temperatura: -- °C</p>
+        <p>Wilgotność: -- %</p>
+        <p>Warunki: --</p>
+    </div>
+
+    <div id="forecast">
+        <h3>Prognoza 5-dniowa</h3>
+
+        <p><strong>2025-01-01 12:00</strong><br>Temp: -- °C<br>Warunki: --</p>
+        <p><strong>2025-01-01 15:00</strong><br>Temp: -- °C<br>Warunki: --</p>
+        <p><strong>2025-01-01 18:00</strong><br>Temp: -- °C<br>Warunki: --</p>
+        <p><strong>2025-01-02 12:00</strong><br>Temp: -- °C<br>Warunki: --</p>
+        <p><strong>2025-01-02 15:00</strong><br>Temp: -- °C<br>Warunki: --</p>
+    </div>
+
+</body>
+</html>
+<script src="config.js"></script>
+<script src="script.js"></script>
